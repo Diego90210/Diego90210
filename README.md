@@ -17,7 +17,6 @@ I'm a **Systems Engineering student** at Universidad de Cartagena and a **softwa
 **Right now**
 
 - 🎓 Studying Systems Engineering at Universidad de Cartagena (expected 2027).
-- 💼 **Incoming Data Science Intern at Bancolombia**, starting **January 27, 2027**.
 - 🚀 Building four projects in the open. All of them are in development; meet them below.
 
 ## 🚀 Projects I'm building
